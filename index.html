@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GST Billing System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>GST Billing System</h2>
+
+<div class="form">
+
+<input type="text" id="customer" placeholder="Customer Name">
+
+<select id="product">
+<option value="">Select Product</option>
+<option value="Laptop" data-price="50000" data-gst="18">Laptop</option>
+<option value="Mobile" data-price="20000" data-gst="18">Mobile</option>
+<option value="Headphone" data-price="2000" data-gst="12">Headphone</option>
+<option value="Keyboard" data-price="1500" data-gst="12">Keyboard</option>
+<option value="Mouse" data-price="800" data-gst="5">Mouse</option>
+</select>
+
+<input type="number" id="qty" placeholder="Quantity">
+
+<button onclick="addProduct()">Add Product</button>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Product</th>
+<th>Price</th>
+<th>Qty</th>
+<th>GST %</th>
+<th>GST Amount</th>
+<th>Total</th>
+</tr>
+</thead>
+
+<tbody id="billTable"></tbody>
+
+</table>
+
+<div class="total">
+
+<h3>Grand Total : ₹ <span id="grandTotal">0</span></h3>
+
+<button onclick="saveBill()">Save Bill</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
